@@ -63,6 +63,6 @@ You can deploy the built `dist/` folder (or `index.html` directly) to any static
 
 ## Links
 
-- **Repository:** https://github.com/Balachandransakthivel/Barkath-portfolio
+- **Repository:** https://github.com/Barkath0024/My-portfolio
 - **GitHub:** https://github.com/Barkath0024
 - **LinkedIn:** https://www.linkedin.com/in/barkath0024/
